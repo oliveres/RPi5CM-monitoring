@@ -27,7 +27,7 @@ services:
     restart: on-failure
 
   cadvisor:
-    image: gcr.io/cadvisor/cadvisor
+    image: ghcr.io/google/cadvisor:latest
     volumes:
       - /:/rootfs:ro
       - /var/run:/var/run:ro
