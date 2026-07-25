@@ -1,0 +1,13 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+# Prázdná konfigurace scrape_configs, protože server nebude sbírat žádné lokální metriky
+scrape_configs: []
+
+# Volitelná konfigurace pro zabezpečení remote write endpointu
+# remote_write_receiver:
+#   basic_auth:
+#     users:
+#       - username: ${REMOTE_USER}
+#         password: ${REMOTE_PASSWORD} 
